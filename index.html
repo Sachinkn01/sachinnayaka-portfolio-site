@@ -221,8 +221,8 @@
       .project .desc { color: var(--muted); margin-top: 13px; max-width: 64ch; position: relative; }
       .project ul { list-style: none; margin: 19px 0 0; padding: 0; display: grid; gap: 10px; position: relative; }
       .project.featured ul { grid-template-columns: 1fr 1fr; gap: 10px 38px; }
-      .project ul li { display: flex; gap: 11px; color: var(--muted); font-size: .97rem; }
-      .project ul li::before { content: "▸"; color: var(--cyan); font-weight: 800; flex: none; }
+      .project ul li { display: block; position: relative; padding-left: 22px; color: var(--muted); font-size: .97rem; line-height: 1.65; }
+      .project ul li::before { content: "▸"; color: var(--cyan); font-weight: 800; position: absolute; left: 0; top: 0; }
       .metric-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 20px; position: relative; }
       .metric { font-family: "JetBrains Mono", monospace; font-size: .8rem; font-weight: 600; background: linear-gradient(135deg, var(--blue), #0ea5c6); color: #fff; padding: 6px 13px; border-radius: 999px; }
       .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line-soft); position: relative; }
